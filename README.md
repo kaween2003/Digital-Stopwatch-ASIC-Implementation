@@ -45,7 +45,7 @@ It demonstrates the full ASIC flow from RTL to GDSII for a 4-digit stopwatch wit
 - KLayout
 
 ### Documentation
-For a detailed walk-through of the flow and setup instructions, see the [Digital_Design_with_OSIC_tools.pdf](Digital_Design_with_OSIC_tools.pdf) document in this repo.
+For a detailed walk-through of the flow and setup instructions, see the [Digital_Design_with_OSIC_tools.pdf](Digital_Design_with_OSIC_tools.pdf) document in this repo..
 
 ## 📚 References
 
